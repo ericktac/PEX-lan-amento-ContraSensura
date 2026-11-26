@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* Paleta CONTRA SENSURA */
+@theme {
+  --color-brand-black: #0f0f0f;
+  --color-brand-nude: #e1dace;
+  --color-off-white: #faf8f4;
+  --color-natural-white: #ffffff;
+}
+
+/* Custom styles */
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Modal — barra de rolagem discreta e harmonizada com o card */
+.modal-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(15, 15, 15, 0.25) transparent;
+}
+
+.modal-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.modal-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.modal-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(15, 15, 15, 0.25);
+  border-radius: 9999px;
+}
+
+.modal-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(15, 15, 15, 0.45);
+}
